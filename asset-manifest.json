@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/MockProduct_API/static/css/main.3130cbdc.css",
+    "main.js": "/MockProduct_API/static/js/main.3fcf2d5a.js",
+    "static/js/453.1dabf53a.chunk.js": "/MockProduct_API/static/js/453.1dabf53a.chunk.js",
+    "index.html": "/MockProduct_API/index.html",
+    "main.3130cbdc.css.map": "/MockProduct_API/static/css/main.3130cbdc.css.map",
+    "main.3fcf2d5a.js.map": "/MockProduct_API/static/js/main.3fcf2d5a.js.map",
+    "453.1dabf53a.chunk.js.map": "/MockProduct_API/static/js/453.1dabf53a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3130cbdc.css",
+    "static/js/main.3fcf2d5a.js"
+  ]
+}
